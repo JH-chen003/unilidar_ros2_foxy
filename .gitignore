@@ -1,0 +1,19 @@
+build/
+install/
+log/
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+CMakeFiles/
+CMakeCache.txt
+*.swp
+.DS_Store
+# 大檔建議用 Git LFS
+*.bag
+*.db3
+*.pcd
+*.ply
+*.onnx
+*.pt
+*.pth
